@@ -179,7 +179,9 @@ body.nav-active { overflow: hidden; }
 .h3,
 .h4 { font-weight: var(--fw-700); }
 
-.w-100 { width: 100%; }
+.w-100 { 
+  width: 100%; 
+}
 
 .has-before {
   position: relative;
@@ -487,6 +489,7 @@ body.nav-active { overflow: hidden; }
 }
 
 .hero-banner {
+  height: auto;
   border-radius: var(--blob-radius);
   overflow: hidden;
   animation: blobAnim 30s linear infinite;

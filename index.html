@@ -1,666 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Aryan Singh - Web & AI Developer</title>
-  <meta name="title" content="Aryan Singh - Web & AI Developer">
-  <meta name="description" content="This is a personal portfolio html template made by codewithsadee">
-
-  <!-- 
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./letter-a.png">
-
-  <!-- 
-    - google font link
-  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Aryan Singh — Associate Software Engineer at ABB. Building full-stack products, industrial analytics experiences, and location-aware field applications.">
+  <meta property="og:title" content="Aryan Singh — Software Engineer">
+  <meta property="og:description" content="Full-stack engineer building useful software across web, cloud, data, and geospatial experiences.">
+  <meta property="og:type" content="website">
+  <title>Aryan Singh — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- 
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!-- 
-    - preload images
-  -->
-  <link rel="preload" as="image" href="./assets/images/hero-banner.jpg">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0d12;--panel:#11151d;--panel2:#151b25;--text:#f2f4f8;--muted:#9aa5b5;--line:#252d3a;--accent:#a6f36b;--accent2:#c8f5a6;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono,.eyebrow,.tag,.date,.nav-status{font-family:"DM Mono",monospace}.mono,.eyebrow{letter-spacing:.08em;text-transform:uppercase}.eyebrow{font-size:.76rem;color:var(--accent);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:22px;height:1px;background:var(--accent)}.muted{color:var(--muted)}.section{padding:108px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;letter-spacing:-.06em;margin:12px 0 0}.section-head p{max-width:430px;color:var(--muted);margin:0}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,13,18,.84);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.15rem}.brand span{color:var(--accent)}.nav-links{display:flex;gap:27px;align-items:center}.nav-links a{font-size:.82rem;color:#b8c0cc;transition:.2s}.nav-links a:hover{color:var(--accent)}.nav-cta{border:1px solid #48543f;border-radius:99px;padding:9px 15px;color:var(--accent)!important}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 11px}
+    .hero{padding:100px 0 96px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:620px;height:620px;right:-180px;top:-230px;background:radial-gradient(circle,rgba(166,243,107,.10),transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center;position:relative;z-index:1}.availability{display:inline-flex;align-items:center;gap:9px;border:1px solid #34412f;background:#121a11;border-radius:99px;padding:7px 12px;color:#c6eeb0;font: .72rem "DM Mono",monospace;letter-spacing:.02em}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}h1{font-size:clamp(3.6rem,8vw,7.3rem);line-height:.98;letter-spacing:-.085em;margin:25px 0 20px;font-weight:800}.hero h1 span{color:var(--accent)}.hero-role{font-size:clamp(1.05rem,2vw,1.35rem);color:#c5ccd7;margin:0 0 20px}.hero-copy{max-width:650px;color:var(--muted);font-size:1.02rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:9px;font-size:.86rem;font-weight:800;transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--accent);color:#10150c}.btn-secondary{border:1px solid #394252;color:var(--text)}.btn-secondary:hover{border-color:var(--accent)}.arrow{font-size:1.1rem}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:42px;color:var(--muted);font: .72rem "DM Mono",monospace;text-transform:uppercase;letter-spacing:.06em}.hero-meta span{display:flex;align-items:center;gap:8px}.portrait-wrap{justify-self:end;position:relative;width:min(100%,360px)}.portrait-frame{aspect-ratio:4/5;border-radius:18px;border:1px solid #35402e;background:linear-gradient(145deg,#1d2b1b,#151a20 55%,#202a32);overflow:hidden;position:relative}.portrait-frame img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82)}.portrait-note{position:absolute;bottom:18px;left:18px;background:rgba(9,12,14,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.13);border-radius:10px;padding:10px 13px;font:.68rem "DM Mono",monospace;color:#dce4d7}.portrait-note strong{display:block;color:var(--accent);font-weight:500;font-size:.8rem}.portrait-orbit{position:absolute;inset:-13px -13px 13px 13px;border:1px solid rgba(166,243,107,.2);border-radius:22px;z-index:-1}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}.stat{padding:22px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-size:1.55rem;letter-spacing:-.06em}.stat span{font-size:.75rem;color:var(--muted)}
+    .experience-list{border-top:1px solid var(--line)}.experience{display:grid;grid-template-columns:210px 1fr;gap:45px;padding:34px 0;border-bottom:1px solid var(--line)}.date{font-size:.74rem;color:var(--accent);padding-top:5px}.exp-title{display:flex;justify-content:space-between;gap:20px;align-items:start}.exp-title h3{font-size:1.25rem;letter-spacing:-.04em;margin:0}.company{color:var(--muted);font-size:.9rem;margin-top:3px}.exp-bullets{margin:17px 0 0;padding-left:18px;color:#b2bbc8;font-size:.9rem}.exp-bullets li{padding:4px 0 4px 4px}.exp-bullets li::marker{color:var(--accent)}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:.66rem;color:#c4ccd7;border:1px solid #303947;border-radius:5px;padding:5px 8px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-4px);border-color:#596b4a}.project-visual{height:210px;background:radial-gradient(circle at 80% 20%,rgba(166,243,107,.16),transparent 38%),linear-gradient(135deg,#18212a,#10151c);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.project-visual img{width:100%;height:100%;object-fit:cover;opacity:.82}.project-visual .visual-label{position:absolute;bottom:14px;left:16px;font:.68rem "DM Mono",monospace;color:#d8e5cf;letter-spacing:.08em;text-transform:uppercase}.project-body{padding:23px}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.project h3{font-size:1.15rem;letter-spacing:-.04em;margin:0}.project-kind{font:.65rem "DM Mono",monospace;color:var(--accent);text-transform:uppercase}.project p{font-size:.86rem;color:var(--muted);margin:12px 0 0}.project-links{display:flex;gap:17px;margin-top:20px;font-size:.78rem;font-weight:800}.project-links a{color:var(--accent)}.project-links a:hover{text-decoration:underline}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}.skill-card h3{font-size:.95rem;margin:0 0 15px}.skill-card p{font-size:.82rem;line-height:2;color:var(--muted);margin:0}.skill-card p span{color:#e1e6ed}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:25px}.info-card h3{margin:0;font-size:1.08rem}.info-card .sub{color:var(--muted);font-size:.83rem;margin:5px 0 15px}.info-card p{color:#b6bfcb;font-size:.85rem;margin:0}.award-list{display:grid;gap:12px}.award{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);padding:15px;border-radius:10px}.award-icon{width:36px;height:36px;border-radius:9px;background:#202c1a;color:var(--accent);display:grid;place-items:center;font-size:1.05rem}.award strong{display:block;font-size:.85rem}.award small{color:var(--muted);font-size:.74rem}
+    .coding-card{display:flex;justify-content:space-between;align-items:center;gap:25px;background:linear-gradient(110deg,#172019,#121821);border:1px solid #35432f;border-radius:15px;padding:30px}.coding-card h3{font-size:1.35rem;letter-spacing:-.04em;margin:0}.coding-card p{color:var(--muted);font-size:.86rem;max-width:650px;margin:9px 0 0}.coding-mark{font:800 2.8rem "DM Mono",monospace;color:var(--accent);opacity:.9}
+    footer{padding:70px 0 35px;border-top:1px solid var(--line);background:#090b0f}.footer-top{display:flex;justify-content:space-between;gap:35px;align-items:start}.footer-top h2{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.07em;line-height:1.05;margin:12px 0}.footer-top p{color:var(--muted);max-width:460px}.footer-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:end}.footer-links a{border:1px solid var(--line);border-radius:8px;padding:10px 13px;font-size:.78rem}.footer-links a:hover{border-color:var(--accent);color:var(--accent)}.copyright{border-top:1px solid var(--line);margin-top:55px;padding-top:20px;display:flex;justify-content:space-between;gap:15px;color:#758091;font:.68rem "DM Mono",monospace}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.nav-links{gap:15px}.nav-links a{font-size:.75rem}.hero-grid{grid-template-columns:1fr .65fr;gap:30px}.portrait-wrap{width:min(100%,280px)}.experience{grid-template-columns:150px 1fr;gap:25px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 34px))}.section{padding:76px 0}.nav{height:68px}.menu{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 22px;background:#0e1117;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:11px 0;font-size:.9rem}.nav-cta{border:0;padding-left:0}.hero{padding:68px 0 70px}.hero-grid{grid-template-columns:1fr}.portrait-wrap{justify-self:start;width:min(76%,290px);margin:18px 0 0 12px;grid-row:2}.hero-meta{margin-top:28px;gap:14px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.section-head{display:block}.section-head p{margin-top:14px}.experience{grid-template-columns:1fr;gap:9px;padding:27px 0}.exp-title{display:block}.project-grid,.two-col{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr}.coding-card{align-items:start;flex-direction:column}.coding-mark{font-size:2rem}.footer-top{display:block}.footer-links{justify-content:start;margin-top:25px}.copyright{flex-direction:column}.project-visual{height:185px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
 </head>
-
 <body>
-
-  <!-- 
-    - #PRELOADER
-  -->
-
-  <div class="preloader" data-preloader>
-    <div class="circle"></div>
-  </div>
-
-
-
-
-
-  <!-- 
-    - #HEADER
-  -->
-
-  <header class="header" data-header>
-    <div class="container">
-
-      <a href="#" class="logo">
-        <img src="./assets/images/Name1.png" width="250" height="70" alt="Pfolio home">
-      </a>
-
-      <button class="nav-toggle-btn" data-nav-toggler data-nav-toggle-btn aria-label="Toggle menu">
-        <span class="line line-1"></span>
-        <span class="line line-2"></span>
-      </button>
-
-      <nav class="navbar" data-navbar>
-        <ul class="navbar-list">
-
-          <li>
-            <a href="#" class="navbar-link">Home</a>
-          </li>
-
-          <li>
-            <a href="https://drive.google.com/file/d/1ng9ts_2Vb2qptbMvHsXLcSgm_qXBCykO/view?usp=sharing"
-              class="navbar-link" target="_blank">Resume</a>
-          </li>
-
-          <li>
-            <a href="https://github.com/ary1905" class="navbar-link" target="_blank">GitHub</a>
-          </li>
-
-          <li>
-            <a href="#projects" class="navbar-link">Projects</a>
-          </li>
-
-          <li>
-            <a href="#education" class="navbar-link">Education</a>
-          </li>
-
-          <li>
-            <a href="#skills" class="navbar-link">Skils</a>
-          </li>
-
-          <li>
-            <a href="#experience" class="navbar-link">Experience</a>
-          </li>
-
-          <li>
-            <a href="#contact" class="navbar-link">Contact</a>
-          </li>
-
-        </ul>
-      </nav>
-
-      <div class="overlay" data-nav-toggler data-overlay></div>
-
+<header>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">ARYAN<span>.</span></a>
+    <button class="menu" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact" class="nav-cta">Get in touch ↗</a>
     </div>
-  </header>
-
-
-
-
-
-  <main>
-    <article>
-
-      <!-- 
-        - #HERO
-      -->
-
-      <section class="section hero" aria-label="home">
-        <div class="container">
-
-          <div class="hero-content">
-
-            <h1 class="h1 hero-title">Aryan Singh</h1>
-
-            <p class="hero-subtitle">
-              Creative Web & AI Developer
-            </p>
-
-            <div class="hero-banner">
-              <img src="./assets/images/1.jpg" width="800" height="800" alt="kane williams" class="w-100">
-            </div>
-
-            <p class="section-text">
-              Hi, I’m Aryan singh and I am a passionate creator and developer with a flair for design and innovation.
-            </p>
-
-            <a href="https://drive.google.com/file/d/1ng9ts_2Vb2qptbMvHsXLcSgm_qXBCykO/view?usp=sharing"
-              class="btn has-before" target="_blank">
-              <span class="span">Download CV</span>
-              <ion-icon name="download-outline" aria-hidden="true"></ion-icon>
-            </a>
-
-
-          </div>
-
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="availability"><span class="dot"></span> SOFTWARE ENGINEER · BENGALURU, INDIA</div>
+        <h1>Aryan<br><span>Singh.</span></h1>
+        <p class="hero-role">Associate Software Engineer at ABB</p>
+        <p class="hero-copy">I build software that connects people, data, and real-world operations. My work spans full-stack product development, industrial analytics, cloud-connected data workflows, and location-aware field applications.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://drive.google.com/file/d/1s7C-xfywpGSIRETEjwX69vXeWyl0Qqyo/view" target="_blank" rel="noopener">View resume <span class="arrow">↗</span></a>
+          <a class="btn btn-secondary" href="#projects">Explore my work <span class="arrow">↓</span></a>
         </div>
-      </section>
+        <div class="hero-meta"><span>↗ Full-stack engineering</span><span>↗ Industrial software</span><span>↗ Geospatial applications</span></div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-orbit"></div>
+        <div class="portrait-frame">
+          <!-- Replace this image with your preferred professional photograph. Keep the path or update it below. -->
+          <img src="./assets/images/1.jpg" alt="Portrait of Aryan Singh">
+          <div class="portrait-note"><strong>Building things that matter.</strong>Code · Product · Impact</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="wrap" style="padding-bottom:78px">
+    <div class="stats reveal">
+      <div class="stat"><strong>50+</strong><span>UAT & production defects resolved</span></div>
+      <div class="stat"><strong>~10K/min</strong><span>Telemetry records in pipeline</span></div>
+      <div class="stat"><strong>8.50/10</strong><span>Undergraduate CGPA</span></div>
+      <div class="stat"><strong>2025–Now</strong><span>Building at ABB</span></div>
+    </div>
+  </section>
 
-      <!-- 
-        - #PORTFOLIO
-      -->
-
-      <section class="portfolio" aria-labelledby="portfolio-label" id="projects">
-
-        <div class="title-wrapper container">
-
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">Where I've worked</div><h2>Experience</h2></div><p>Working on software used in industrial environments, from operational workflows to analytics and enterprise integrations.</p></div>
+      <div class="experience-list">
+        <article class="experience reveal">
+          <div class="date">AUG 2025 — PRESENT<br><span class="muted">Bengaluru, India</span></div>
           <div>
-            <p class="section-subtitle" id="portfolio-label">Our Works</p>
-
-            <h2 class="h2 section-title">Projects</h2>
-          </div>
-
-        </div>
-
-        <div class="slider" data-slider>
-
-          <ul class="slider-container" data-slider-container>
-
-            <li class="slider-item">
-              <div class="portfolio-card img-holder" style="--width: 600; --height: 600;">
-
-                <img src="./assets/images/project1.jpg" width="600" height="600" loading="lazy" alt="portfolio"
-                  class="img-cover">
-
-                <div class="card-content">
-                  <h3 class="h3 card-title">Apple Clone Website</h3>
-
-                  <p class="card-text">
-                    Developed a meticulously crafted and fully responsive website inspired by Apple's design ethos,
-                    seamlessly blending sleek aesthetics with user-friendly functionality to deliver an immersive
-                    digital experience.
-                  </p>
-                </div>
-
-                <a href="https://apple-clone-eta.vercel.app/" class="layer-link"
-                  aria-label="More about my Apple Clone Website" target="_blank"></a>
-
-              </div>
-            </li>
-
-            <li class="slider-item">
-              <div class="portfolio-card img-holder" style="--width: 600; --height: 600;">
-
-                <img src="./assets/images/project5.png" width="600" height="600" loading="lazy" alt="portfolio"
-                  class="img-cover">
-
-                <div class="card-content">
-                  <h3 class="h3 card-title">Task Management Application</h3>
-
-                  <p class="card-text">
-                    The Task Management App is a full-stack application designed to help users manage their tasks efficiently. It features a React frontend, a Django backend, and utilizes PostgreSQL for data storage. The application allows users to create, update, and delete tasks, providing a user-friendly interface for managing their to-do lists.
-                  </p>
-                </div>
-
-                <a href="https://task-app-32zs.onrender.com/" class="layer-link"
-                  aria-label="More about my Task Management Application" target="_blank"></a>
-
-              </div>
-            </li>
-
-            <li class="slider-item">
-              <div class="portfolio-card img-holder" style="--width: 600; --height: 600;">
-
-                <img src="./assets/images/project2.png" width="600" height="600" loading="lazy" alt="portfolio"
-                  class="img-cover">
-
-                <div class="card-content">
-                  <h3 class="h3 card-title">Library Management Portal</h3>
-
-                  <p class="card-text">The Library Management System optimizes bookkeeping with inventory control and
-                    borrower tracking. Streamlining operations, it integrates new entries and maintains accurate
-                    records, enhancing the efficiency of library management. </p>
-                </div>
-
-                <a href="https://library-management-portal-slsz-b5043zg7l-ary1905s-projects.vercel.app/"
-                  class="layer-link" aria-label="More about my Library Management Website" target="_blank"></a>
-
-              </div>
-            </li>
-
-            <li class="slider-item">
-              <div class="portfolio-card img-holder" style="--width: 600; --height: 600;">
-
-                <img src="./assets/images/project3.png" width="600" height="600" loading="lazy" alt="portfolio"
-                  class="img-cover">
-
-                <div class="card-content">
-                  <h3 class="h3 card-title">Product Landing Page</h3>
-
-                  <p class="card-text">Mobile landing page project designed to provide a seamless and user-friendly
-                    experience for
-                    visitors. The landing page features a clean and responsive design, quick load times ensuring an
-                    engaging introduction to the content it represented.</p>
-                </div>
-
-                <a href="https://elevate-x-react-app-vercel.vercel.app" class="layer-link"
-                  aria-label="More about my Landing Page" target="_blank"></a>
-
-              </div>
-            </li>
-
-            <li class="slider-item">
-              <div class="portfolio-card img-holder" style="--width: 600; --height: 600;">
-
-                <img src="./assets/images/project4.png" width="600" height="600" loading="lazy" alt="portfolio"
-                  class="img-cover">
-
-                <div class="card-content">
-                  <h3 class="h3 card-title">Text Utilities Wesbite</h3>
-
-                  <p class="card-text">Text utilities website is an online platform that provides various tools for
-                    text-related tasks,
-                    including text formatting, character counting, and text analysis.</p>
-                </div>
-
-                <a href="https://text-utilities-chi.vercel.app" class="layer-link"
-                  aria-label="More about my Text Utils App" target="_blank"></a>
-
-              </div>
-            </li>
-
-          </ul>
-
-          <div class="slider-controls">
-            <button class="slider-control prev" data-slider-prev aria-label="Slide to previous item">
-              <div class="line"></div>
-              <div class="arrow"></div>
-            </button>
-
-            <button class="slider-control next" data-slider-next aria-label="Slide to next item">
-              <div class="line"></div>
-              <div class="arrow"></div>
-            </button>
-          </div>
-
-        </div>
-
-      </section>
-
-
-
-
-      <!-- 
-        - #SERVICE
-      -->
-
-      <section class="service" aria-labelledby="service-label" id="education">
-        <div class="container">
-
-          <div class="title-wrapper">
-
-            <div>
-
-              <h2 class="h2 section-title" id="service-label">Education</h2>
-            </div>
-
-          </div>
-
-          <div class="slider" data-slider>
-
-            <ul class="slider-container service-list" data-slider-container>
-
-              <li class="slider-item" data-slider-item>
-                <div class="service-card">
-
-                  <h3 class="h3 card-title">Manipal Institute of Technology</h3>
-                  <h3 class="h3 card-title">BTech in Computer Science and Engineering</h3>
-
-                  <p class="card-text">
-                    CGPA: 8.32
-                  </p>
-                  <p class="card-text">
-                    2021 - Present
-                  </p>
-                  <p class="card-text">
-                    Manipal
-                  </p>
-
-                  <span class="text-lg card-number">01</span>
-
-                </div>
-              </li>
-
-              <li class="slider-item" data-slider-item>
-                <div class="service-card">
-
-                  <h3 class="h3 card-title">A.S.N. Senior Secondary School</h3>
-                  <h3 class="h3 card-title">C.B.S.E Intermediate (12th) or Equivalent</h3>
-
-                  <p class="card-text">
-                    Percentage: 85%
-                  </p>
-                  <p class="card-text">
-                    2008 - 2020
-                  </p>
-                  <p class="card-text">
-                    Delhi
-                  </p>
-
-                  <span class="text-lg card-number">02</span>
-
-                </div>
-              </li>
-
-              <li class="slider-item" data-slider-item>
-                <div class="service-card">
-
-                  <h3 class="h3 card-title">A.S.N. Senior Secondary School</h3>
-                  <h3 class="h3 card-title">C.B.S.E Matriculate (10th) or Equivalent</h3>
-
-                  <p class="card-text">
-                    Percentage: 88%
-                  </p>
-                  <p class="card-text">
-                    2008 - 2018
-                  </p>
-                  <p class="card-text">
-                    Delhi
-                  </p>
-
-                  <span class="text-lg card-number">02</span>
-
-                </div>
-              </li>
-
+            <div class="exp-title"><div><h3>Associate Software Engineer</h3><div class="company">ABB · Process Automation</div></div></div>
+            <ul class="exp-bullets">
+              <li><strong>Emission Vision:</strong> Developing a mobile-first Progressive Web App for industrial field operations, connecting work-order management with location-aware leak inspection and navigation workflows.</li>
+              <li>Engineered ArcGIS-based route planning, integrating geocoding, route computation, route comparison, turn-by-turn directions, and navigation-state handling.</li>
+              <li>Implemented offline and caching capabilities to support field workflows under unreliable network conditions.</li>
+              <li>Built work-order workflows with Kanban and tabular views, drag-and-drop status transitions, filtering, and reactive state management using Angular Signals.</li>
+              <li><strong>Genix Datalyzer — DQR Dashboard:</strong> Took end-to-end full-stack ownership of a production analytics dashboard (Angular 19 + .NET 8), supporting continuity and feature delivery across multiple industrial plants and analysers.</li>
+              <li>Contributed to a near-real-time telemetry pipeline handling approximately 10K records per minute; resolved 50+ UAT and production defects and investigated distributed-system issues across Kubernetes, APIs, and ingestion workflows.</li>
             </ul>
-
-            <div class="slider-controls">
-              <button class="slider-control prev" data-slider-prev aria-label="Slide to previous item">
-                <div class="line"></div>
-                <div class="arrow"></div>
-              </button>
-
-              <button class="slider-control next" data-slider-next aria-label="Slide to next item">
-                <div class="line"></div>
-                <div class="arrow"></div>
-              </button>
-            </div>
-
+            <div class="tags"><span class="tag">Angular</span><span class="tag">.NET 8</span><span class="tag">ArcGIS</span><span class="tag">Azure</span><span class="tag">Kubernetes</span><span class="tag">Telemetry</span></div>
           </div>
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #SKILLS
-      -->
-
-      <section class="section skills" aria-label="our skills" id="skills">
-        <div class="container">
-
-          <p class="section-subtitle">I Make The Future</p>
-
-          <h2 class="h2 section-title">Skills & Strengths.</h2>
-
-          <div class="skills-wrapper">
-
-            <div class="portfolio_skills1">
-              <ion-icon name="language-outline" style="font-size: 40px;"></ion-icon>
-              <h2 class="section-text">Programming-Languages</h2>
-              <ul class="skills-List" style="font-size: 25px;">
-                <li>&#x2022; C / C++</li>
-                <li>&#x2022; Python</li>
-                <li>&#x2022; Java</li>
-              </ul>
-            </div>
-
-            <div class="portfolio_skills2">
-              <ion-icon name="code-outline" style="font-size: 40px;"></ion-icon>
-              <h2 class="section-text">Web Development</h2>
-              <ul class="skills-List" style="font-size: 25px;">
-                <li>&#x2022; HTML / CSS</li>
-                <li>&#x2022; JavaScript</li>
-                <li>&#x2022; ReactJS</li>
-                <li>&#x2022; NodeJS</li>
-                <li>&#x2022; PHP</li>
-                <li>&#x2022; Django</li>
-              </ul>
-            </div>
-
-            <div class="portfolio_skills3">
-              <svg viewBox="0 0 448 512" width="45px" height="35px" fill="#666977" xmlns="http://www.w3.org/2000/svg"><path d="m448 73.143v45.714c0 40.286-100.333 73.143-224 73.143s-224-32.857-224-73.143v-45.714c0-40.286 100.333-73.143 224-73.143s224 32.857 224 73.143zm0 102.857v102.857c0 40.286-100.333 73.143-224 73.143s-224-32.857-224-73.143v-102.857c48.125 33.143 136.208 48.572 224 48.572s175.874-15.429 224-48.572zm0 160v102.857c0 40.286-100.333 73.143-224 73.143s-224-32.857-224-73.143v-102.857c48.125 33.143 136.208 48.572 224 48.572s175.874-15.429 224-48.572z"/></svg>
-              <h2 class="section-text">Database Management</h2>
-              <ul class="skills-List" style="font-size: 25px;">
-                <li>&#x2022; MySQL</li>
-                <li>&#x2022; Oracle SQL</li>
-                <li>&#x2022; PostgreSQL</li>
-              </ul>
-            </div>
-
-            <div class="portfolio_skills4">
-              <svg height="35px" viewBox="0 0 32 32" width="45px" xmlns="http://www.w3.org/2000/svg" fill="#666977"><path d="m27 24a2.9609 2.9609 0 0 0 -1.2854.3008l-4.3005-4.3008h-3.4141v2h2.5859l3.7146 3.7148a2.9665 2.9665 0 0 0 -.3005 1.2852 3 3 0 1 0 3-3zm0 4a1 1 0 1 1 1-1 1.0009 1.0009 0 0 1 -1 1z"/><path d="m27 13a2.9948 2.9948 0 0 0 -2.8157 2h-6.1843v2h6.1843a2.9947 2.9947 0 1 0 2.8157-4zm0 4a1 1 0 1 1 1-1 1.0009 1.0009 0 0 1 -1 1z"/><path d="m27 2a3.0033 3.0033 0 0 0 -3 3 2.9657 2.9657 0 0 0 .3481 1.373l-3.7524 3.627h-2.5957v2h3.4043l4.3989-4.2524a2.9987 2.9987 0 1 0 1.1968-5.7476zm0 4a1 1 0 1 1 1-1 1.0009 1.0009 0 0 1 -1 1z"/><path d="m18 6h2v-2h-2a3.9756 3.9756 0 0 0 -3 1.3823 3.9756 3.9756 0 0 0 -3-1.3823h-1a9.01 9.01 0 0 0 -9 9v6a9.01 9.01 0 0 0 9 9h1a3.9756 3.9756 0 0 0 3-1.3823 3.9756 3.9756 0 0 0 3 1.3823h2v-2h-2a2.0023 2.0023 0 0 1 -2-2v-16a2.0023 2.0023 0 0 1 2-2zm-6 20h-1a7.0047 7.0047 0 0 1 -6.92-6h1.92v-2h-2v-4h3a3.0033 3.0033 0 0 0 3-3v-2h-2v2a1.0009 1.0009 0 0 1 -1 1h-2.92a7.0047 7.0047 0 0 1 6.92-6h1a2.0023 2.0023 0 0 1 2 2v4h-2v2h2v4h-2a3.0033 3.0033 0 0 0 -3 3v2h2v-2a1.0009 1.0009 0 0 1 1-1h2v4a2.0023 2.0023 0 0 1 -2 2z"/><path d="m0 0h32v32h-32z" fill="none"/></svg>
-              <h2 class="section-text">Machine Learning</h2>
-              <ul class="skills-List" style="font-size: 25px;">
-                <li>&#x2022; Computer Vision - OpenCV</li>
-                <li>&#x2022; Natural Language Processing</li>
-              </ul>
-
-            </div>
-
-            <div class="portfolio_skills5">
-              <svg viewBox="0 0 1024 1024" height="35px" width="45px" xmlns="http://www.w3.org/2000/svg" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle cx="512" cy="512" r="512" style="fill:#007cc5"></circle> <path d="M256 359.88v304.24h310.82L871 359.88zm83.62 56.58h.14c22.11 0 49.06 6.29 68.56 16.22l-21 36.64C365.92 459 355.17 458 343 457.36c-18.14-1-27.26 5.51-27.4 12.5-.18 8.52 17.13 16.23 33.45 21.47 24.7 7.85 56.1 18.33 60.9 48.7l45.15-119.36h52.45l52.88 142.91-.2-142.86H621c57.84 0 85 19.58 85 64.53 0 40.36-28 64.42-75.25 64.42h-19.56l-.19 53.69-92-.09-6.38-23.27a101.65 101.65 0 0 1-31.56 4.83 100.52 100.52 0 0 1-32.32-5.12l-9.19 23.54-51.25.16 2.3-11.84c-.73.64-1.43 1.29-2.22 1.91-13.7 11-30.94 16.11-52.18 16.49h-5.48c-24.41 0-45.89-5.78-66.13-17.28l18.71-37.12c20.26 12 33 14.68 50.11 14.31 8.89-.18 15.32-1.8 19.52-6.13a14.29 14.29 0 0 0 4-9.45c.17-9.64-13.56-14.17-30.36-19.37-13.62-4.22-29.08-10-41.17-18.83-14.31-10.53-21.12-23.69-20.78-42.27a51 51 0 0 1 14.49-35.31c13.31-13.76 34.76-22.12 60.54-22.12zm271.55 42.8v48.8h13.35c17.78 0 32-5.92 32-24.72 0-18.16-14.19-24.09-32-24.09zm-130.32 19.65-19.17 60.54a54.92 54.92 0 0 0 19.38 3.39 56.79 56.79 0 0 0 19-3.22l-18.87-60.71z" style="fill:#fff"></path> </g></svg>
-              <h2 class="section-text">SAP Development</h2>
-              <ul class="skills-List" style="font-size: 25px;">
-                <li>&#x2022; SAP Fiori</li>
-                <li>&#x2022; SAP ABAP</li>
-              </ul>
-
-            </div>
+        </article>
+        <article class="experience reveal">
+          <div class="date">JAN 2025 — JUL 2025<br><span class="muted">Bengaluru, India</span></div>
+          <div>
+            <div class="exp-title"><div><h3>Software Developer Intern</h3><div class="company">ABB · Genix Datalyzer</div></div></div>
+            <ul class="exp-bullets">
+              <li>Developed Angular-based industrial analytics dashboards and integrated backend APIs to surface telemetry data and operational insights.</li>
+              <li>Worked across the telemetry-to-dashboard pipeline, debugging data mapping, validating Azure Data Explorer ingestion, and contributing to Azure Data Factory migration workflows.</li>
+              <li>Helped validate a pipeline handling 1,000+ files per test run, with average queue-processing delay of approximately 2.1 seconds and dashboard refresh under 3 seconds.</li>
+            </ul>
+            <div class="tags"><span class="tag">Angular</span><span class="tag">Azure Data Explorer</span><span class="tag">Azure Data Factory</span><span class="tag">REST APIs</span></div>
           </div>
-
-        </div>
-      </section>
-
-
-      <!-- 
-        - #BLOG
-      -->
-
-      <section class="section blog" aria-labelledby="blog-label" id="experience">
-        <div class="container">
-
-          <h2 class="h2 section-title">Internships and Work Experience</h2>
-
-          <ul class="blog-list">
-
-            <li>
-              <div class="blog-card">
-
-                <div class="card-content">
-
-                  <time class="time" datetime="2023-06-12">
-                    <span class="span text-lg">June 2023</span>
-                  </time>
-                  <time class="time" datetime="2023-06-12">
-                    <span class="span text-lg">-</span>
-                  </time>
-
-                  <time class="time" datetime="2023-07-15">
-                    <span class="span text-lg">July 2023</span>
-                  </time>
-
-                  <div>
-                    <h3 class="h3 card-title">Edunet Foundation - IBM Skillsbuild</h3>
-
-                    <p class="card-text">
-                      Web Development Intern
-                    </p>
-
-                    <ul>
-                      <li>&#x2022; Accomplished the development of a project that entailed creating a website clone,
-                        demonstrating proficiency in React, HTML, CSS, and Javascript .</li>
-                      <li>&#x2022; Implemented mobile optimization strategy, resulting in a high responsive website that
-                        adapts seamlessly to various screen sizes.</li>
-                      <li>&#x2022; Achieved a significant improvement in user experience on mobile devices, ensuring
-                        accessibility and functionality across a diverse range of platforms.</li>
-                    </ul>
-
-                    <br>
-                    <br>
-                    <a href="https://drive.google.com/file/d/1WFofYbtBDxyHMwRpdYXm9zraIdIRefLr/view?usp=sharing"
-                      class="btn has-before" target="_blank">
-                      <span class="span">Certification</span>
-
-                      <ion-icon name="arrow-forward"></ion-icon>
-                    </a>
-                  </div>
-
-                </div>
-
-              </div>
-
-              <div class="blog-card">
-
-                <div class="card-content">
-
-                  <time class="time" datetime="2024-05-15">
-                    <span class="span text-lg">May 2024</span>
-                  </time>
-                  <time class="time" datetime="2024-05-15">
-                    <span class="span text-lg">-</span>
-                  </time>
-
-                  <time class="time" datetime="2024-07-15">
-                    <span class="span text-lg">July 2024</span>
-                  </time>
-
-                  <div>
-                    <h3 class="h3 card-title">Sun Pharmaceutical Industries Ltd.</h3>
-
-                    <p class="card-text">
-                      SAP Intern
-                    </p>
-
-                    <ul>
-                      <li>&#x2022; Designed and implemented dashboard using SAP Fiori for efficient product management and real-time data visualization.</li>
-                      <li>&#x2022; Facilitated development and testing by setting up a reliable mock server using the UI5 framework by setting it to the Northwind service endpoint, configuring it to simulate OData service responses, allowing my team to work with consistent data and test various scenarios without depending on the live service.</li>
-                      <li>&#x2022; Sun Pharma Romania Project: Transition from SAP ECC to SAP S/4 HANA</li>
-                      <ul>
-                        <li>&#x2022; Migrated ECC tables to HANA, created new tables for production plants, and added new fields to existing tables.</li>
-                        <li>&#x2022; Replaced hardcoded plant data in ECC with dynamic data for HANA.</li>
-                        <li>&#x2022; Configured Zebra printers for HANA and made UI/UX adjustments in SAP GUI.</li>
-                        <li>&#x2022; Created and modified IDOCs for the ECC to HANA transition, ensuring accurate data mapping.</li>
-                      </ul>
-                    </ul>
-
-                    <br>
-                    <br>
-                    <a href="https://drive.google.com/file/d/193Jr_kilB9omR_fnOILlcLLXF-4r1L7P/view?usp=sharing"
-                      class="btn has-before" target="_blank">
-                      <span class="span">Certification</span>
-
-                      <ion-icon name="arrow-forward"></ion-icon>
-                    </a>
-                  </div>
-
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </div>
-      </section>
-
-    </article>
-  </main>
-
-
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
-  <footer class="footer" id="contact">
-    <div class="container">
-
-      <ul class="footer-list">
-
-        <li>
-          <p class="h4 footer-list-title">Get in touch</p>
-        </li>
-
-        <li>
-          <a href="mailto:info@kwilliams.com" class="footer-link">aryansingh0519@gmail.com</a>
-        </li>
-
-      </ul>
-
-      <ul class="social-list">
-
-        <li>
-          <a href="https://github.com/ary1905" class="social-link" target="_blank">
-            <ion-icon name="logo-github"></ion-icon>
-          </a>
-        </li>
-
-        <li>
-          <a href="https://www.instagram.com/aryan_singh0519/" class="social-link" target="_blank">
-            <ion-icon name="logo-instagram"></ion-icon>
-          </a>
-        </li>
-
-        <li>
-          <a href="https://www.linkedin.com/in/aryan-singh-394910250/" class="social-link" target="_blank">
-            <ion-icon name="logo-linkedin"></ion-icon>
-          </a>
-        </li>
-        
-        <li>
-          <a href="https://leetcode.com/u/aryan1905/" class="social-link" target="_blank">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" enable-background="new 0 0 24 24" viewBox="0 0 24 24" id="leetcode">
-              <path d="M22,14.355c0-0.742-0.564-1.346-1.26-1.346H10.676c-0.696,0-1.26,0.604-1.26,1.346s0.563,1.346,1.26,1.346H20.74C21.436,15.702,22,15.098,22,14.355z" fill="#FFFFFF"></path>
-              <path d="M3.482,18.187l4.313,4.361C8.768,23.527,10.113,24,11.598,24c1.485,0,2.83-0.512,3.805-1.494l2.588-2.637c0.51-0.514,0.492-1.365-0.039-1.9c-0.531-0.535-1.375-0.553-1.884-0.039l-2.676,2.607c-0.462,0.467-1.102,0.662-1.809,0.662s-1.346-0.195-1.81-0.662l-4.298-4.363c-0.463-0.467-0.696-1.15-0.696-1.863c0-0.713,0.233-1.357,0.696-1.824l4.285-4.38c0.463-0.467,1.116-0.645,1.822-0.645s1.346,0.195,1.809,0.662l2.676,2.606c0.51,0.515,1.354,0.497,1.885-0.038c0.531-0.536,0.549-1.387,0.039-1.901l-2.588-2.636c-0.649-0.646-1.471-1.116-2.392-1.33l-0.034-0.007l2.447-2.503c0.512-0.514,0.494-1.366-0.037-1.901c-0.531-0.535-1.376-0.552-1.887-0.038L3.482,10.476C2.509,11.458,2,12.813,2,14.311C2,15.809,2.509,17.207,3.482,18.187z" fill="#FFFFFF"></path>
-            </svg>
-          </a>
-        </li>
-
-      </ul>
-
+        </article>
+        <article class="experience reveal">
+          <div class="date">MAY 2024 — JUL 2024<br><span class="muted">Mumbai, India</span></div>
+          <div>
+            <div class="exp-title"><div><h3>Software Development Engineering Intern</h3><div class="company">Sun Pharmaceutical Industries Ltd. · SAP Fiori & S/4HANA Migration</div></div></div>
+            <ul class="exp-bullets">
+              <li>Developed responsive SAP Fiori dashboards using SAPUI5 for product data visualization and reporting.</li>
+              <li>Configured a UI5 mock server to simulate OData services, enabling consistent frontend development and test scenarios.</li>
+              <li>Contributed to the SAP ECC-to-S/4HANA migration through data-table updates, dynamic plant-specific fields, and IDoc changes for system integration.</li>
+            </ul>
+            <div class="tags"><span class="tag">SAPUI5</span><span class="tag">SAP Fiori</span><span class="tag">OData</span><span class="tag">S/4HANA</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="muted" style="font-size:.76rem;margin-top:18px">Some professional work is presented at a high level; implementation details and internal systems are not publicly disclosed.</p>
     </div>
-  </footer>
+  </section>
 
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">Selected builds</div><h2>Projects</h2></div><p>A selection of academic and personal projects that reflect my interests in applied AI, full-stack engineering, and building useful interfaces.</p></div>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-visual"><img src="./assets/images/Kavach.jpg" alt="AI traffic intelligence project preview" onerror="this.style.display='none'"><span class="visual-label">Computer vision · Applied AI</span></div>
+          <div class="project-body"><div class="project-top"><h3>AI-Powered Traffic Intelligence</h3><span class="project-kind">01 / AI</span></div><p>Built a crash-detection system using YOLO and TensorFlow, achieving 93% accuracy in project evaluation. A React and Flask application serves predictions, manages alert workflows, and presents incident history and analytics.</p><div class="tags"><span class="tag">React</span><span class="tag">Flask</span><span class="tag">YOLO</span><span class="tag">TensorFlow</span></div><div class="project-links"><a href="https://drive.google.com/file/d/1qSHIu-F4ZWlloa-jDKGoCFX3HkFcC1_n/view?usp=sharing" target="_blank" rel="noopener">Project Report ↗</a></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-visual"><img src="./assets/images/AttendEase.jpg" alt="AttendEase project preview" onerror="this.style.display='none'"><span class="visual-label">Full-stack · Web application</span></div>
+          <div class="project-body"><div class="project-top"><h3>AttendEase</h3><span class="project-kind">02 / WEB</span></div><p>Developed and deployed an attendance management platform with role-based access for administrators, teachers, and students, backed by centralized attendance workflows.</p><div class="tags"><span class="tag">React</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Python</span></div><div class="project-links"><a href="https://github.com/ary1905/AttendEase-Project" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-visual"><img src="./assets/images/project2.png" alt="Library management portal preview" onerror="this.style.display='none'"><span class="visual-label">Product development · Web</span></div>
+          <div class="project-body"><div class="project-top"><h3>Library Management Portal</h3><span class="project-kind">03 / WEB</span></div><p>A web application for library operations, including book inventory, borrower tracking, record management, and new-entry workflows.</p><div class="tags"><span class="tag">Web development</span><span class="tag">Database</span><span class="tag">CRUD</span></div><div class="project-links"><a href="https://library-management-portal-slsz-b5043zg7l-ary1905s-projects.vercel.app/" target="_blank" rel="noopener">Live project ↗</a></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-visual"><img src="./assets/images/project3.png" alt="Apple-inspired website preview" onerror="this.style.display='none'"><span class="visual-label">Frontend · Responsive design</span></div>
+          <div class="project-body"><div class="project-top"><h3>Apple-Inspired Website</h3><span class="project-kind">04 / FRONTEND</span></div><p>A responsive website inspired by Apple's visual language, emphasizing clean layouts, polished interactions, and adaptable page design.</p><div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span></div><div class="project-links"><a href="https://apple-clone-eta.vercel.app/" target="_blank" rel="noopener">Live project ↗</a></div></div>
+        </article>
+      </div>
+      <div style="margin-top:22px"><a class="btn btn-secondary" href="https://github.com/ary1905" target="_blank" rel="noopener">More on GitHub ↗</a></div>
+    </div>
+  </section>
 
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">Tools of the trade</div><h2>Technical toolkit</h2></div><p>Technologies I have used across professional work, internships, and projects.</p></div>
+      <div class="skills-grid">
+        <div class="skill-card reveal"><h3>Languages</h3><p><span>C++</span> · Python · Java · JavaScript · TypeScript · C#</p></div>
+        <div class="skill-card reveal"><h3>Frontend</h3><p><span>Angular</span> · React · HTML · CSS</p></div>
+        <div class="skill-card reveal"><h3>Backend</h3><p><span>.NET</span> · Node.js · Django · Flask · REST APIs</p></div>
+        <div class="skill-card reveal"><h3>Cloud & Infrastructure</h3><p><span>Azure</span> · Azure Data Explorer · Azure Data Factory · Docker · Kubernetes · Linux</p></div>
+        <div class="skill-card reveal"><h3>Data & Databases</h3><p><span>SQL</span> · KQL · MongoDB · PostgreSQL · CrateDB</p></div>
+        <div class="skill-card reveal"><h3>Testing & Developer Tools</h3><p><span>Playwright</span> · Jest · Karma · Jasmine · SonarQube · Git</p></div>
+      </div>
+    </div>
+  </section>
 
-
-
-  <!-- 
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!-- 
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">A little more</div><h2>Beyond the code</h2></div><p>Curiosity, consistency, and a willingness to keep learning shape how I approach engineering.</p></div>
+      <div class="two-col">
+        <div class="info-card reveal"><div class="eyebrow">Education</div><h3 style="margin-top:13px">Manipal Institute of Technology</h3><div class="sub">B.Tech, Computer Science & Engineering · Oct 2021 – Jul 2025</div><p>CGPA: <strong style="color:var(--text)">8.50 / 10</strong><br>Manipal, Karnataka, India</p></div>
+        <div class="info-card reveal"><div class="eyebrow">Recognition</div><h3 style="margin-top:13px;margin-bottom:17px">Awards & achievements</h3><div class="award-list">
+          <div class="award"><div class="award-icon">✦</div><div><strong>Pinnacle Performance Award</strong><small>ABB · 2026</small></div></div>
+          <div class="award"><div class="award-icon">✦</div><div><strong>Rising Star Award</strong><small>ABB · 2025</small></div></div>
+          <div class="award"><div class="award-icon">⌁</div><div><strong>Kavach Hackathon — Consolation Prize</strong><small>AICTE, Ministry of Education · 2023</small></div></div>
+        </div></div>
+      </div>
+      <div class="coding-card reveal" style="margin-top:18px">
+        <div><div class="eyebrow">Problem solving</div><h3 style="margin-top:12px">I enjoy the craft of solving problems.</h3><p>Outside product development, I practice data structures and algorithms and work through programming challenges to sharpen my problem-solving skills.</p><div class="hero-actions" style="margin-top:20px"><a class="btn btn-primary" href="https://leetcode.com/u/aryan1905/" target="_blank" rel="noopener">LeetCode profile ↗</a><a class="btn btn-secondary" href="https://github.com/ary1905" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+        <div class="coding-mark">{ }</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <div><div class="eyebrow">Have a project or opportunity?</div><h2>Let's build<br>something useful.</h2><p>I'm always happy to connect with people working on interesting problems, products, and technologies.</p><a class="btn btn-primary" href="mailto:aryansingh0519@gmail.com">Say hello ↗</a></div>
+      <div class="footer-links"><a href="mailto:aryansingh0519@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/aryan-singh-394910250/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ary1905" target="_blank" rel="noopener">GitHub ↗</a><a href="https://leetcode.com/u/aryan1905/" target="_blank" rel="noopener">LeetCode ↗</a><a href="https://drive.google.com/file/d/16UHkOaR1wZJpcVneDLyIeEhIbfDyaORL/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> Aryan Singh</span><span>Designed & built with care.</span></div>
+  </div>
+</footer>
+<script>
+  const menuButton=document.getElementById('menuButton');
+  const navLinks=document.getElementById('navLinks');
+  menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
 </body>
-
 </html>
